@@ -1,0 +1,7 @@
+Write a TypeScript Playwright regression check using the local checkout demo only.
+The workshop ticket costs $80.00. SAVE10 takes 10% off. There is no tax or shipping.
+Require a visible Order confirmed heading and a visible Paid value of exactly $72.00.
+Take the expected amount from this requirement. Do not copy it from the preview or import the app's calculation.
+Run the same assertion against /bug and /fixed. Do not modify the fixture.
+Report the command, exit code, expected amount and observed amount for each run.
+If you cannot run a command, state that explicitly. Never invent results.

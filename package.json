@@ -1,0 +1,19 @@
+{
+  "name": "checkout-proof",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test src/golden.test.ts",
+    "puzzle": "node src/puzzle.ts",
+    "demo": "node src/demo.ts",
+    "agents": "node verify.mjs",
+    "bench": "node src/bench.ts",
+    "weak": "node src/bench.ts weak",
+    "bug": "node src/bench.ts bug",
+    "fixed": "node src/bench.ts fixed"
+  },
+  "devDependencies": { "@playwright/test": "1.66.1" }
+}
+

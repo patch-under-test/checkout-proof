@@ -1,0 +1,1 @@
+Apply SAVE10, place the order, and check that the order was confirmed.
